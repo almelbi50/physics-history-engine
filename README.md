@@ -2,12 +2,6 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=flat-square&logo=python)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-![Security](https://img.shields.io/badge/Security-GitHub%20Secrets-brightgreen?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
-![Contributions](https://img.shields.io/badge/Contributions-Welcome-blueviolet?style=flat-square)
-
 **Automated two-stage AI pipeline to construct historical knowledge base and scientific profiles of physicists**
 
 [العربية](#-العربية) | [English](#-english)
@@ -166,7 +160,7 @@ physics-history-engine/
 
 إذا اكتشفت ثغرة أمنية:
 1. **لا تفتح issue علني** ❌
-2. **أرسل بريد إلى**: `security@phy-lab.com`
+2. **أرسل بريد إلى**: `almelbi@phy-lab.com`
 3. سيتم الرد خلال 7 أيام عمل ✅
 
 اقرأ [SECURITY.md](./SECURITY.md) لمزيد من التفاصيل
@@ -222,9 +216,13 @@ cat knowledge_base/001_*.json | python -m json.tool
 
 ### 📧 التواصل
 
-- **البريد الرئيسي**: contact@phy-lab.com
-- **الأمان**: security@phy-lab.com
-- **الموقع**: https://phy-lab.com
+<div align="center">
+
+<a href="mailto:almelbi@phy-lab.com"><img src="./assets/contact-card.svg" alt="almelbi@phy-lab.com" width="100%"></a>
+
+**[almelbi@phy-lab.com](mailto:almelbi@phy-lab.com)**
+
+</div>
 
 ### 🙏 شكر خاص
 
@@ -295,7 +293,7 @@ python physics_pipeline.py
 #### Reporting Vulnerabilities 🚨
 
 Found a security issue? Please don't open a public issue.
-Email: `security@phy-lab.com`
+Email: `almelbi@phy-lab.com`
 
 See [SECURITY.md](./SECURITY.md) for details
 
@@ -311,9 +309,13 @@ MIT License - See [LICENSE](./LICENSE)
 
 ### 📧 Contact
 
-- **Email**: contact@phy-lab.com
-- **Security**: security@phy-lab.com
-- **Website**: https://phy-lab.com
+<div align="center">
+
+<a href="mailto:almelbi@phy-lab.com"><img src="./assets/contact-card.svg" alt="almelbi@phy-lab.com" width="100%"></a>
+
+**[almelbi@phy-lab.com](mailto:almelbi@phy-lab.com)**
+
+</div>
 
 ---
 

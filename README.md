@@ -1,35 +1,37 @@
-# 🧬 Physics History Engine | خط معالجة تاريخ الفيزياء
+<a id="top"></a>
 
 <div align="center">
 
+<img src="./assets/header-banner.svg" alt="Physics History Engine | خط معالجة تاريخ الفيزياء" width="100%">
+
 **Automated two-stage AI pipeline to construct historical knowledge base and scientific profiles of physicists**
 
-[العربية](#-العربية) | [English](#-english)
+[العربية](#العربية) · [English](#english)
 
 </div>
 
 ---
 
-## 🇸🇦 العربية
+## العربية
 
-### 📋 نظرة عامة
+### نظرة عامة
 
 نظام ذكي ثنائي المرحلة لاستخلاص السير الذاتية والإسهامات العلمية لعلماء الفيزياء من المصادر الموثقة، وتحويلها إلى مقالات أكاديمية احترافية باللغة العربية الفصحى، مع النشر التلقائي على منصة phy-lab.com عبر WordPress REST API.
 
 يستخدم النظام نموذج **Gemini 3.6 Flash** لتحليل السير العلمية وصياغة المحتوى الأكاديمي بمعايير عالية من الدقة والموثوقية.
 
-### ✨ المميزات الرئيسية
+### المميزات الرئيسية
 
 | الميزة | الوصف |
 |--------|-------|
-| 🤖 **استخلاص ذكي** | استخدام Google Gemini AI لتحليل عميق للسير الذاتية والإسهامات العلمية |
-| 📄 **توليد أكاديمي** | صياغة مقالات HTML احترافية باللغة العربية الفصحى مع معادلات LaTeX |
-| 🔗 **نشر تلقائي** | تكامل مباشر مع WordPress REST API لنشر المقالات كمسودات |
-| 🛡️ **أمان عالي** | جميع البيانات الحساسة في GitHub Secrets، بدون تعريض credentials |
-| 📊 **جودة مضمونة** | نظام QA يقيّم كل مقال قبل النشر |
-| 🌍 **مفتوح المصدر** | رخصة MIT - للفائدة العامة للمجتمع الأكاديمي |
+| **استخلاص ذكي** | استخدام Google Gemini AI لتحليل عميق للسير الذاتية والإسهامات العلمية |
+| **توليد أكاديمي** | صياغة مقالات HTML احترافية باللغة العربية الفصحى مع معادلات LaTeX |
+| **نشر تلقائي** | تكامل مباشر مع WordPress REST API لنشر المقالات كمسودات |
+| **أمان عالي** | جميع البيانات الحساسة في GitHub Secrets، بدون تعريض credentials |
+| **جودة مضمونة** | نظام QA يقيّم كل مقال قبل النشر |
+| **مفتوح المصدر** | رخصة MIT - للفائدة العامة للمجتمع الأكاديمي |
 
-### 🏗️ البنية المعمارية
+### البنية المعمارية
 
 ```
 scientists.json ──────────────────────┐
@@ -54,7 +56,7 @@ WordPress Draft ─────────────────────�
                                           - إضافة التنويه الآلي
 ```
 
-### 🚀 التثبيت والتشغيل
+### التثبيت والتشغيل
 
 #### المتطلبات الأساسية
 - **Python 3.9+**
@@ -108,7 +110,7 @@ export $(cat .env | xargs)
     "status": "pending"
   },
   {
-    "id": "002", 
+    "id": "002",
     "name": "ألبيرت أينشتاين",
     "status": "pending"
   }
@@ -124,7 +126,7 @@ python physics_pipeline.py
 git push origin main
 ```
 
-### 📂 هيكل المشروع
+### هيكل المشروع
 
 ```
 physics-history-engine/
@@ -146,9 +148,9 @@ physics-history-engine/
 └── requirements.txt             # المتطلبات (pip)
 ```
 
-### 🔐 الأمان
+### الأمان
 
-#### معايير الأمان المطبقة ✅
+#### معايير الأمان المطبقة
 
 - **بدون Credentials معروضة**: جميع API keys و passwords في GitHub Secrets
 - **Validation شامل**: فحص جميع المدخلات قبل المعالجة
@@ -156,16 +158,16 @@ physics-history-engine/
 - **HTTPS بـ SSL Verification**: اتصالات آمنة مع WordPress
 - **JSON Parsing آمن**: تحقق من الحجم والصيغة
 
-#### الإبلاغ عن ثغرات أمنية 🚨
+#### الإبلاغ عن ثغرات أمنية
 
 إذا اكتشفت ثغرة أمنية:
-1. **لا تفتح issue علني** ❌
+1. **لا تفتح issue علني**
 2. **أرسل بريد إلى**: `almelbi@phy-lab.com`
-3. سيتم الرد خلال 7 أيام عمل ✅
+3. سيتم الرد خلال 7 أيام عمل
 
 اقرأ [SECURITY.md](./SECURITY.md) لمزيد من التفاصيل
 
-### 📊 استخدام الموارد
+### استخدام الموارد
 
 | المورد | الاستخدام |
 |--------|----------|
@@ -174,7 +176,7 @@ physics-history-engine/
 | **Storage** | ~50KB per knowledge base JSON |
 | **Execution Time** | ~30-60 ثانية per scientist |
 
-### 🛠️ أمثلة الاستخدام
+### أمثلة الاستخدام
 
 #### إضافة عالم جديد
 ```json
@@ -196,25 +198,25 @@ ls -la knowledge_base/
 cat knowledge_base/001_*.json | python -m json.tool
 ```
 
-### 📚 المراجع والموارد
+### المراجع والموارد
 
 - [Google Gemini API Documentation](https://ai.google.dev)
 - [WordPress REST API](https://developer.wordpress.org/rest-api/)
 - [LaTeX Math Reference](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
 - [MathJax Documentation](https://docs.mathjax.org/)
 
-### 🤝 المساهمة
+### المساهمة
 
-نرحب بـ Pull Requests! 🎉
+نرحب بـ Pull Requests!
 
 اقرأ [CONTRIBUTING.md](./CONTRIBUTING.md) لمعرفة كيفية المساهمة
 
-### 📝 الترخيص
+### الترخيص
 
 هذا المشروع تحت رخصة **MIT License**
 اقرأ [LICENSE](./LICENSE) للتفاصيل
 
-### 📧 التواصل
+### التواصل
 
 <div align="center">
 
@@ -224,32 +226,32 @@ cat knowledge_base/001_*.json | python -m json.tool
 
 </div>
 
-### 🙏 شكر خاص
+### شكر خاص
 
 شكر لكل من ساهم أو ساعد في هذا المشروع!
 
 ---
 
-## 🇬🇧 English
+## English
 
-### 📋 Overview
+### Overview
 
 An intelligent two-stage system for extracting biographies and scientific contributions of physicists from reliable sources, transforming them into professional academic articles in formal Arabic, with automatic publishing on phy-lab.com via WordPress REST API.
 
 The system uses **Gemini 3.6 Flash** model for deep analysis and academic-grade content generation.
 
-### ✨ Key Features
+### Key Features
 
 | Feature | Description |
 |---------|-------------|
-| 🤖 **Smart Extraction** | Uses Google Gemini AI for deep biography and contribution analysis |
-| 📄 **Academic Generation** | Produces professional HTML articles in formal Arabic with LaTeX equations |
-| 🔗 **Automatic Publishing** | Direct WordPress REST API integration for draft publication |
-| 🛡️ **High Security** | All sensitive data in GitHub Secrets, no credential exposure |
-| 📊 **Quality Assurance** | QA system evaluates each article before publishing |
-| 🌍 **Open Source** | MIT License - for the academic community's benefit |
+| **Smart Extraction** | Uses Google Gemini AI for deep biography and contribution analysis |
+| **Academic Generation** | Produces professional HTML articles in formal Arabic with LaTeX equations |
+| **Automatic Publishing** | Direct WordPress REST API integration for draft publication |
+| **High Security** | All sensitive data in GitHub Secrets, no credential exposure |
+| **Quality Assurance** | QA system evaluates each article before publishing |
+| **Open Source** | MIT License - for the academic community's benefit |
 
-### 🚀 Installation & Setup
+### Installation & Setup
 
 #### Prerequisites
 - Python 3.9+
@@ -280,9 +282,9 @@ export WP_PASSWORD="app-password"
 python physics_pipeline.py
 ```
 
-### 🔐 Security
+### Security
 
-#### Applied Security Standards ✅
+#### Applied Security Standards
 
 - **No Exposed Credentials**: All secrets in GitHub Secrets
 - **Input Validation**: All inputs checked before processing
@@ -290,24 +292,24 @@ python physics_pipeline.py
 - **HTTPS with SSL**: Verified connections to WordPress
 - **Safe JSON Parsing**: Size and format validation
 
-#### Reporting Vulnerabilities 🚨
+#### Reporting Vulnerabilities
 
 Found a security issue? Please don't open a public issue.
 Email: `almelbi@phy-lab.com`
 
 See [SECURITY.md](./SECURITY.md) for details
 
-### 🤝 Contributing
+### Contributing
 
-We welcome Pull Requests! 
+We welcome Pull Requests!
 
 Read [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines
 
-### 📝 License
+### License
 
 MIT License - See [LICENSE](./LICENSE)
 
-### 📧 Contact
+### Contact
 
 <div align="center">
 
@@ -321,10 +323,10 @@ MIT License - See [LICENSE](./LICENSE)
 
 <div align="center">
 
-**Made with ❤️ for Physics Educators & Researchers Worldwide**
+**Built for Physics Educators & Researchers Worldwide**
 
 *Advancing scientific knowledge through open-source tools*
 
-[⬆️ Back to Top](#-physics-history-engine)
+[Back to Top](#top)
 
 </div>

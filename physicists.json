@@ -853,4 +853,284 @@
     "period": "Condensed Matter Physics",
     "status": "pending"
   }
+  {
+    "id": "123",
+    "name": "Claudius Ptolemy",
+    "arabic_name": "بطليموس",
+    "period": "Classical Antiquity",
+    "status": "pending"
+  },
+  {
+    "id": "124",
+    "name": "Ibn Sahl",
+    "arabic_name": "ابن سهل",
+    "period": "Islamic Golden Age",
+    "status": "pending"
+  },
+  {
+    "id": "125",
+    "name": "Nasir al-Din al-Tusi",
+    "arabic_name": "نصير الدين الطوسي",
+    "period": "Islamic Golden Age",
+    "status": "pending"
+  },
+  {
+    "id": "126",
+    "name": "Nicolaus Copernicus",
+    "arabic_name": "نيكولاس كوبرنيكوس",
+    "period": "Scientific Revolution",
+    "status": "pending"
+  },
+  {
+    "id": "127",
+    "name": "René Descartes",
+    "arabic_name": "رينيه ديكارت",
+    "period": "Scientific Revolution",
+    "status": "pending"
+  },
+  {
+    "id": "128",
+    "name": "Émilie du Châtelet",
+    "arabic_name": "إميلي دو شاتليه",
+    "period": "Classical Mechanics & Optics",
+    "status": "pending"
+  },
+  {
+    "id": "129",
+    "name": "Henry Cavendish",
+    "arabic_name": "هنري كافنديش",
+    "period": "Classical Mechanics & Optics",
+    "status": "pending"
+  },
+  {
+    "id": "130",
+    "name": "Hermann von Helmholtz",
+    "arabic_name": "هيرمان فون هلمهولتز",
+    "period": "Thermodynamics",
+    "status": "pending"
+  },
+  {
+    "id": "131",
+    "name": "Cecilia Payne-Gaposchkin",
+    "arabic_name": "سيسيليا باين",
+    "period": "Astrophysics",
+    "status": "pending"
+  },
+  {
+    "id": "132",
+    "name": "John Stewart Bell",
+    "arabic_name": "جون ستيوارت بيل",
+    "period": "Quantum Mechanics",
+    "status": "pending"
+  },
+  {
+    "id": "133",
+    "name": "Johannes Diderik van der Waals",
+    "arabic_name": "يوهانس ديديريك فان دير فالس",
+    "period": "Thermodynamics",
+    "status": "pending"
+  },
+  {
+    "id": "134",
+    "name": "Wilhelm Wien",
+    "arabic_name": "فيلهلم فين",
+    "period": "Thermodynamics",
+    "status": "pending"
+  },
+  {
+    "id": "135",
+    "name": "James Franck",
+    "arabic_name": "جيمس فرانك",
+    "period": "Quantum Physics",
+    "status": "pending"
+  },
+  {
+    "id": "136",
+    "name": "Jean Baptiste Perrin",
+    "arabic_name": "جان باتيست بيران",
+    "period": "Statistical Mechanics",
+    "status": "pending"
+  },
+  {
+    "id": "137",
+    "name": "C.T.R. Wilson",
+    "arabic_name": "تشارلز ويلسون",
+    "period": "Nuclear & Particle Physics",
+    "status": "pending"
+  },
+  {
+    "id": "138",
+    "name": "Victor F. Hess",
+    "arabic_name": "فيكتور هيس",
+    "period": "Nuclear & Particle Physics",
+    "status": "pending"
+  },
+  {
+    "id": "139",
+    "name": "Carl D. Anderson",
+    "arabic_name": "كارل أندرسون",
+    "period": "Particle Physics",
+    "status": "pending"
+  },
+  {
+    "id": "140",
+    "name": "Otto Stern",
+    "arabic_name": "أوتو شتيرن",
+    "period": "Quantum Physics",
+    "status": "pending"
+  },
+  {
+    "id": "141",
+    "name": "Isidor Isaac Rabi",
+    "arabic_name": "إيزيدور رابي",
+    "period": "Atomic & Nuclear Physics",
+    "status": "pending"
+  },
+  {
+    "id": "142",
+    "name": "Felix Bloch",
+    "arabic_name": "فيليكس بلوخ",
+    "period": "Condensed Matter Physics",
+    "status": "pending"
+  },
+  {
+    "id": "143",
+    "name": "Eugene Wigner",
+    "arabic_name": "يوجين فيغنر",
+    "period": "Quantum Mechanics",
+    "status": "pending"
+  },
+  {
+    "id": "144",
+    "name": "Sin-Itiro Tomonaga",
+    "arabic_name": "شينيتشيرو توموناغا",
+    "period": "Quantum Electrodynamics",
+    "status": "pending"
+  },
+  {
+    "id": "145",
+    "name": "Julian Schwinger",
+    "arabic_name": "جوليان شوينغر",
+    "period": "Quantum Electrodynamics",
+    "status": "pending"
+  },
+  {
+    "id": "146",
+    "name": "Hannes Alfvén",
+    "arabic_name": "هانس ألفين",
+    "period": "Plasma Physics",
+    "status": "pending"
+  },
+  {
+    "id": "147",
+    "name": "Dennis Gabor",
+    "arabic_name": "دينيس غابور",
+    "period": "Optics & Wave Theory",
+    "status": "pending"
+  },
+  {
+    "id": "148",
+    "name": "Leon N. Cooper",
+    "arabic_name": "ليون كوبر",
+    "period": "Condensed Matter Physics",
+    "status": "pending"
+  },
+  {
+    "id": "149",
+    "name": "Robert Schrieffer",
+    "arabic_name": "جون روبرت شريفر",
+    "period": "Condensed Matter Physics",
+    "status": "pending"
+  },
+  {
+    "id": "150",
+    "name": "Philip W. Anderson",
+    "arabic_name": "فيليب أندرسون",
+    "period": "Condensed Matter Physics",
+    "status": "pending"
+  },
+  {
+    "id": "151",
+    "name": "Arno Penzias",
+    "arabic_name": "آرنو بنزياس",
+    "period": "Cosmology",
+    "status": "pending"
+  },
+  {
+    "id": "152",
+    "name": "Kenneth G. Wilson",
+    "arabic_name": "كينيث ويلسون",
+    "period": "Statistical Mechanics",
+    "status": "pending"
+  },
+  {
+    "id": "153",
+    "name": "Klaus von Klitzing",
+    "arabic_name": "كلاوس فون كليتسينغ",
+    "period": "Condensed Matter Physics",
+    "status": "pending"
+  },
+  {
+    "id": "154",
+    "name": "Ernst Ruska",
+    "arabic_name": "إرنست روسكا",
+    "period": "Microscopy & Surface Physics",
+    "status": "pending"
+  },
+  {
+    "id": "155",
+    "name": "Gerardus 't Hooft",
+    "arabic_name": "جيرارد توفت",
+    "period": "Quantum Field Theory",
+    "status": "pending"
+  },
+  {
+    "id": "156",
+    "name": "Andre Geim",
+    "arabic_name": "أندريه غايم",
+    "period": "Condensed Matter Physics",
+    "status": "pending"
+  },
+  {
+    "id": "157",
+    "name": "Shuji Nakamura",
+    "arabic_name": "شوجي ناكامورا",
+    "period": "Condensed Matter Physics",
+    "status": "pending"
+  },
+  {
+    "id": "158",
+    "name": "Kip S. Thorne",
+    "arabic_name": "كيب ثورن",
+    "period": "Astrophysics",
+    "status": "pending"
+  },
+  {
+    "id": "159",
+    "name": "Donna Strickland",
+    "arabic_name": "دونا ستريكلاند",
+    "period": "Quantum Electronics & Lasers",
+    "status": "pending"
+  },
+  {
+    "id": "160",
+    "name": "Andrea Ghez",
+    "arabic_name": "أندريا غيز",
+    "period": "Astrophysics",
+    "status": "pending"
+  },
+  {
+    "id": "161",
+    "name": "Alain Aspect",
+    "arabic_name": "آلان أسبيه",
+    "period": "Quantum Information",
+    "status": "pending"
+  },
+  {
+    "id": "162",
+    "name": "Anne L’Huillier",
+    "arabic_name": "آن لويلييه",
+    "period": "Quantum Electronics & Lasers",
+    "status": "pending"
+  }
 ]
